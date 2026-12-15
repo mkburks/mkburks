@@ -15,6 +15,7 @@
 |---|---|---|
 | [**accountable-ai**](https://github.com/mkburks/accountable-ai) | Judgment Protocols + an Active Directory-style permission model for AI agents. Working policy engine, 14 tests, Claude skill. | Python, JSON Schema, Claude Skills |
 | [**artemon**](https://github.com/mkburks/artemon) · [▶ live demo](https://artemon.vercel.app) | Proposal builder, client dashboards and ROI tracking for financial consultants. | React, TypeScript, Tailwind, shadcn/ui |
+| [**profit-lever-system**](https://github.com/mkburks/profit-lever-system) · [▶ sample plan](https://mkburks.github.io/profit-lever-system/) | A Claude skill that interviews a service-business owner, benchmarks their numbers against their industry and builds an interactive profit plan. 93 strategies, 20 tests. | Claude Skills, Python, SVG |
 | [**voice-dna**](https://github.com/mkburks/voice-dna) | A Claude skill that interviews you, profiles your writing voice, and checks every draft against it. | Claude Skills |
 
 ## 🛠️ Apps I've shipped
