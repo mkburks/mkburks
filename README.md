@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi, I'm Michael Burks Jr. 👋
 
-<!--
-**mkburks/mkburks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**I build AI agents, Claude skills and operator dashboards for small businesses. Then I put guardrails on them.**
 
-Here are some ideas to get you started:
+- 🧠 Claude skills that turn a repeatable workflow into one sentence
+- 🤖 Agents that take real actions, with owners and audit trails
+- 📊 Dashboards that run a business from one screen
+- 🛒 Selling them at **The AI Shelf**: download it yourself, or I host it for you
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## ⭐ Featured repos
+
+| Repo | What it is | Built with |
+|---|---|---|
+| [**accountable-ai**](https://github.com/mkburks/accountable-ai) | Judgment Protocols + an Active Directory-style permission model for AI agents. Working policy engine, 14 tests, Claude skill. | Python, JSON Schema, Claude Skills |
+| [**voice-dna**](https://github.com/mkburks/voice-dna) | A Claude skill that interviews you, profiles your writing voice, and checks every draft against it. | Claude Skills |
+
+## 🛠️ Apps I've shipped
+
+| App | What it does |
+|---|---|
+| **Command Center OS** | Operator dashboard: revenue, KPIs, tasks, client CRM, private onboarding portals and an AI advisor |
+| **Power Map Pro** | Researches high-value contacts and builds a five-step entry strategy for each one |
+| **Fundrs.ai** | Scores and ranks deals with deterministic financial, operational and risk models |
+| **Zentri Health** | White-label patient portal and staff dashboard for healthcare offices |
+| **Operators OS** | Guides business leaders through growth frameworks with diagnostic questions and AI insights |
+| **FinScope AI** | Proposal builder and client reporting for financial consultants |
+| **Trader's Compass** | Trade journal, daily discipline tracker and community leaderboard |
+| **The AI Shelf** | Storefront for agents, dashboards and templates, with Stripe checkout and hosted tiers |
+
+**Stack:** Claude (skills, agents, MCP) · Lovable · TypeScript + React · Supabase · Stripe · Python · Zapier
+
+---
+
+## 📐 How I build
+
+1. **Start from the workflow, not the model.** If I can't write the steps down, an agent can't follow them.
+2. **Every agent decision has an owner.** Agents get identities, limits and a receipt for each action.
+3. **Ship small, then sell it.** If it saves me an hour a week, it goes on the shelf.
+
+## 📫 Reach me
+
+- Email: mike@michaelburksjr.com
+- Newsletter: *The Proven Road*
+
+What's one task in your business you'd hand to an agent tomorrow if you trusted it?
