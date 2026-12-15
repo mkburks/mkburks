@@ -19,15 +19,17 @@
 
 ## 🛠️ Apps I've shipped
 
+Linked names open the live app.
+
 | App | What it does |
 |---|---|
+| [**Fundrs.ai**](https://fundrs.lovable.app) | Scores, compares and ranks deals for VC, PE and family offices with deterministic risk-reward models |
+| [**Zentri Health**](https://zentrihealth.com) | White-label AI intake agent for healthcare offices: intake summaries, appointment reminders, insurance checks |
+| [**Tapeline**](https://discipline-trader-suite.lovable.app) | Discipline tracker and trade journal for traders, with streaks and a community leaderboard |
+| [**Artemon**](https://artemon.vercel.app) | Proposal builder and client reporting for financial consultants · [code](https://github.com/mkburks/artemon) |
 | **Command Center OS** | Operator dashboard: revenue, KPIs, tasks, client CRM, private onboarding portals and an AI advisor |
 | **Power Map Pro** | Researches high-value contacts and builds a five-step entry strategy for each one |
-| **Fundrs.ai** | Scores and ranks deals with deterministic financial, operational and risk models |
-| **Zentri Health** | White-label patient portal and staff dashboard for healthcare offices |
 | **Operators OS** | Guides business leaders through growth frameworks with diagnostic questions and AI insights |
-| [**Artemon**](https://artemon.vercel.app) | Proposal builder and client reporting for financial consultants · [code](https://github.com/mkburks/artemon) |
-| **Trader's Compass** | Trade journal, daily discipline tracker and community leaderboard |
 | **The AI Shelf** | Storefront for agents, dashboards and templates, with Stripe checkout and hosted tiers |
 
 **Stack:** Claude (skills, agents, MCP) · Lovable · TypeScript + React · Supabase · Stripe · Python · Zapier
