@@ -14,6 +14,7 @@
 | Repo | What it is | Built with |
 |---|---|---|
 | [**accountable-ai**](https://github.com/mkburks/accountable-ai) | Judgment Protocols + an Active Directory-style permission model for AI agents. Working policy engine, 14 tests, Claude skill. | Python, JSON Schema, Claude Skills |
+| [**artemon**](https://github.com/mkburks/artemon) | Proposal builder, client dashboards and ROI tracking for financial consultants. Deploys to Vercel or Netlify in minutes. | React, TypeScript, Tailwind, shadcn/ui |
 | [**voice-dna**](https://github.com/mkburks/voice-dna) | A Claude skill that interviews you, profiles your writing voice, and checks every draft against it. | Claude Skills |
 
 ## 🛠️ Apps I've shipped
@@ -25,7 +26,7 @@
 | **Fundrs.ai** | Scores and ranks deals with deterministic financial, operational and risk models |
 | **Zentri Health** | White-label patient portal and staff dashboard for healthcare offices |
 | **Operators OS** | Guides business leaders through growth frameworks with diagnostic questions and AI insights |
-| **FinScope AI** | Proposal builder and client reporting for financial consultants |
+| [**Artemon**](https://github.com/mkburks/artemon) | Proposal builder and client reporting for financial consultants |
 | **Trader's Compass** | Trade journal, daily discipline tracker and community leaderboard |
 | **The AI Shelf** | Storefront for agents, dashboards and templates, with Stripe checkout and hosted tiers |
 
