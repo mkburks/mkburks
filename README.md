@@ -1,11 +1,15 @@
-# Hi, I'm Michael Burks Jr. 👋
+# Blackguard
 
-**I build AI agents, Claude skills and operator dashboards for small businesses. Then I put guardrails on them.**
+**AI solutions and services for everyday decisions.**
+
+Blackguard is a consulting firm and software provider in Dallas, Texas. We build AI agents, Claude skills and operator dashboards for small businesses. Then we put guardrails on them.
 
 - 🧠 Claude skills that turn a repeatable workflow into one sentence
 - 🤖 Agents that take real actions, with owners and audit trails
 - 📊 Dashboards that run a business from one screen
-- 🛒 Selling them at **The AI Shelf**: download it yourself, or I host it for you
+- 🛒 Sold at **The AI Shelf**: download it yourself, or we host it for you
+
+🌐 [blackguardsystems.com](https://blackguardsystems.com/) · Founded by **Michael Burks Jr.**
 
 ---
 
@@ -19,7 +23,7 @@
 | [**profit-lever-system**](https://github.com/myblackguard/profit-lever-system) · [▶ sample plan](https://myblackguard.github.io/profit-lever-system/) | A Claude skill that interviews a service-business owner, benchmarks their numbers against their industry and builds an interactive profit plan. 93 strategies, 20 tests. | Claude Skills, Python, SVG |
 | [**voice-dna**](https://github.com/myblackguard/voice-dna) | A Claude skill that interviews you, profiles your writing voice, and checks every draft against it. | Claude Skills |
 
-## 🛠️ Apps I've shipped
+## 🛠️ Apps we've shipped
 
 Linked names open the live app.
 
@@ -38,14 +42,15 @@ Linked names open the live app.
 
 ---
 
-## 📐 How I build
+## 📐 How we build
 
-1. **Start from the workflow, not the model.** If I can't write the steps down, an agent can't follow them.
+1. **Start from the workflow, not the model.** If we can't write the steps down, an agent can't follow them.
 2. **Every agent decision has an owner.** Agents get identities, limits and a receipt for each action.
-3. **Ship small, then sell it.** If it saves me an hour a week, it goes on the shelf.
+3. **Ship small, then sell it.** If it saves a client an hour a week, it goes on the shelf.
 
-## 📫 Reach me
+## 📫 Reach us
 
+- Website: [blackguardsystems.com](https://blackguardsystems.com/)
 - Email: mike@michaelburksjr.com
 - Newsletter: *The Proven Road*
 
