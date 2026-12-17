@@ -13,11 +13,11 @@
 
 | Repo | What it is | Built with |
 |---|---|---|
-| [**accountable-ai**](https://github.com/mkburks/accountable-ai) | Judgment Protocols + an Active Directory-style permission model for AI agents. Working policy engine, 14 tests, Claude skill. | Python, JSON Schema, Claude Skills |
-| [**artemon**](https://github.com/mkburks/artemon) · [▶ live demo](https://artemon.vercel.app) | Proposal builder, client dashboards and ROI tracking for financial consultants. | React, TypeScript, Tailwind, shadcn/ui |
-| [**enterprisepro**](https://github.com/mkburks/enterprisepro) | Client onboarding and branded portals for service firms in regulated industries. Postgres row-level security, token-checked setup flow, 18 tests. | React, TypeScript, Supabase |
-| [**profit-lever-system**](https://github.com/mkburks/profit-lever-system) · [▶ sample plan](https://mkburks.github.io/profit-lever-system/) | A Claude skill that interviews a service-business owner, benchmarks their numbers against their industry and builds an interactive profit plan. 93 strategies, 20 tests. | Claude Skills, Python, SVG |
-| [**voice-dna**](https://github.com/mkburks/voice-dna) | A Claude skill that interviews you, profiles your writing voice, and checks every draft against it. | Claude Skills |
+| [**accountable-ai**](https://github.com/myblackguard/accountable-ai) | Judgment Protocols + an Active Directory-style permission model for AI agents. Working policy engine, 14 tests, Claude skill. | Python, JSON Schema, Claude Skills |
+| [**artemon**](https://github.com/myblackguard/artemon) · [▶ live demo](https://artemon.vercel.app) | Proposal builder, client dashboards and ROI tracking for financial consultants. | React, TypeScript, Tailwind, shadcn/ui |
+| [**enterprisepro**](https://github.com/myblackguard/enterprisepro) | Client onboarding and branded portals for service firms in regulated industries. Postgres row-level security, token-checked setup flow, 18 tests. | React, TypeScript, Supabase |
+| [**profit-lever-system**](https://github.com/myblackguard/profit-lever-system) · [▶ sample plan](https://myblackguard.github.io/profit-lever-system/) | A Claude skill that interviews a service-business owner, benchmarks their numbers against their industry and builds an interactive profit plan. 93 strategies, 20 tests. | Claude Skills, Python, SVG |
+| [**voice-dna**](https://github.com/myblackguard/voice-dna) | A Claude skill that interviews you, profiles your writing voice, and checks every draft against it. | Claude Skills |
 
 ## 🛠️ Apps I've shipped
 
@@ -28,7 +28,7 @@ Linked names open the live app.
 | [**Fundrs.ai**](https://fundrs.lovable.app) | Scores, compares and ranks deals for VC, PE and family offices with deterministic risk-reward models |
 | [**Zentri Health**](https://zentrihealth.com) | White-label AI intake agent for healthcare offices: intake summaries, appointment reminders, insurance checks |
 | [**Tapeline**](https://discipline-trader-suite.lovable.app) | Discipline tracker and trade journal for traders, with streaks and a community leaderboard |
-| [**Artemon**](https://artemon.vercel.app) | Proposal builder and client reporting for financial consultants · [code](https://github.com/mkburks/artemon) |
+| [**Artemon**](https://artemon.vercel.app) | Proposal builder and client reporting for financial consultants · [code](https://github.com/myblackguard/artemon) |
 | **Command Center OS** | Operator dashboard: revenue, KPIs, tasks, client CRM, private onboarding portals and an AI advisor |
 | **Power Map Pro** | Researches high-value contacts and builds a five-step entry strategy for each one |
 | **Operators OS** | Guides business leaders through growth frameworks with diagnostic questions and AI insights |
