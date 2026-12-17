@@ -4,6 +4,7 @@
 
 Blackguard is a consulting firm and software provider in Dallas, Texas. We build AI agents, Claude skills and operator dashboards for small businesses. Then we put guardrails on them.
 
+- 🎯 Clarity sessions that find your #1 business problem before we build anything · [book a call](https://booking.michaelburksjr.com)
 - 🧠 Claude skills that turn a repeatable workflow into one sentence
 - 🤖 Agents that take real actions, with owners and audit trails
 - 📊 Dashboards that run a business from one screen
